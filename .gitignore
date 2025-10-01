@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data and Outputs
+/data/
+/samples/
+/checkpoints/
+*.png
+*.jpg
+*.pth
+*.pt
